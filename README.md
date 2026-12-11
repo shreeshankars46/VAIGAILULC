@@ -54,7 +54,7 @@ The Earth Engine scripts export the stacks and labels. Output maps and checkpoin
 
 ## Citation
 
-Manuscript under review. Please check back for the citation, and use the Zenodo DOI of the release you used once it is listed.
+Manuscript under review.
 
 ## Licence
 
